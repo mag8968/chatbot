@@ -1,0 +1,4 @@
+# The app keeps your API keys and chats and can start MCP programs, so by default it
+# only answers on this computer. Remove this line to reach it from other devices.
+[server]
+address = "localhost"
